@@ -7,12 +7,7 @@ const About = () => {
       <div className="container">
         <h2 className="section-title">Về tôi</h2>
         <p className="section-desc">
-          Hello There, I'm Farzan Bithi. I'm A FrontEnd Web Developer & WordPress Expert
-          For 3Years, Website And Internet Are My Passion. The Job Isn't Complete Until
-          My Client Is Satisfied! I Work Hard To Earn The Best Feedback From My Clients.
-          If You Are Looking For A Web Professional At An Affordable Price, Look No Further.
-          Browse My Portfolio, Feedback, And Projects, And Please Do Not Hesitate To Reach
-          Out To Me. I Am Here To Help You All Create Amazing WordPress Websites.
+          Chào bạn, tôi là một sinh viên năm cuối chuyên ngành Kỹ thuật Phần mềm tại trường HUFLIT. Với nền tảng kỹ thuật vững chắc và niềm đam mê mãnh liệt dành cho công nghệ, tôi không chỉ xây dựng website mà còn kiến tạo những trải nghiệm số tối ưu và hiệu quả.
         </p>
         <button className="btn btn-primary">Let's Talk</button>
       </div>
