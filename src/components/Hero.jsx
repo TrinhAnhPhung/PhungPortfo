@@ -22,9 +22,9 @@ const Hero = () => {
             <h1 className="hero-title">Trịnh Anh Phụng</h1>
             <p className="hero-subtitle">FrontEnd Web Developer & WordPress Expert</p>
             <p className="hero-intro">
-              Chuyên thiết kế Landing Page và Website doanh nghiệp chuẩn UI/UX. Tôi biến ý tưởng của bạn thành những sản phẩm số mượt mà, tối ưu hiển thị trên mọi thiết bị giúp nâng tầm thương hiệu và thu hút khách hàng hiệu quả.
-            </p>
-            <button className="hero-btn">Hãy bắt đầu thôi nào!</button>
+          Mình ở đây để giúp bạn biến những ý tưởng ấp ủ thành những sản phẩm số thực sự mượt mà và đẹp mắt. Không chỉ là website chuẩn thiết kế giao diện người dùng dễ sử dụng mà mình sẽ cùng bạn nâng tầm thương hiệu và thu hút khách hàng hiệu quả trên mọi thiết bị. Cùng mình bắt đầu nhé!   
+           </p>
+            <button className="hero-btn">Hãy bắt đầu xem những dự án mình đã tận như thế nào nhé!</button>
           </div>
 
           <div className="hero-right">
