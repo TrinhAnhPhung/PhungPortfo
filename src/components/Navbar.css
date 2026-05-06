@@ -1,3 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap');
+
+
+@font-face {
+  font-family: 'Phung Trinh Dev';
+  src: url('/fonts/phung-trinh-dev.ttf') format('truetype');
+}
 .navbar {
   position: fixed;
   top: 0;
@@ -22,6 +29,9 @@
   font-size: 1.5rem;
   font-weight: bold;
   color: var(--primary);
+  font-family: 'Phung Trinh Dev', cursive; /* Add this line */
+  letter-spacing: 0.5px;
+  font-style: italic; /* Optional: for signature effect */
 }
 
 .logo svg {

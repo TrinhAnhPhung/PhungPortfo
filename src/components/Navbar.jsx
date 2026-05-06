@@ -36,7 +36,7 @@ const Navbar = () => {
       <div className="container">
         <div className="nav-wrapper">
           <div className="logo">
-            <span>Phung's Portfo</span>
+            <span>Phung Trinh Dev</span>
           </div>
 
           <button
@@ -62,7 +62,7 @@ const Navbar = () => {
                 className={`nav-link ${activeLink === '#about' ? 'active' : ''}`}
                 onClick={handleNavClick}
               >
-                Về tôi
+                Về mình
               </a>
             </li>
             <li>

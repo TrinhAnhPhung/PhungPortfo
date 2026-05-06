@@ -1,7 +1,8 @@
 import React from 'react'
 import { FaHtml5, FaCss3Alt, FaBootstrap, FaReact, FaWordpress } from 'react-icons/fa'
 import './Skills.css'
-
+import figmaImage from '/images/Figma.png'
+import wordpressImage from '/images/Wordpress.png'
 const Skills = () => {
   const skillsData = [
     { name: 'Html', percentage: 95 },
@@ -14,27 +15,34 @@ const Skills = () => {
     { name: 'React', percentage: 80 },
   ]
 
-  const skillIcons = [
-    FaHtml5,
-    FaCss3Alt,
-    null,
-    FaBootstrap,
-    null,
-    FaReact,
-  ]
+ const skillIcons = [
+  FaHtml5,
+  FaCss3Alt,
+  figmaImage,
+  FaBootstrap,
+  null,  // jQuery không có icon
+  wordpressImage,
+  FaReact,
+]
 
   return (
     <section id="skills" className="skills">
       <div className="container">
         <h2 className="section-title">
-          As a <span className="highlight">Front End Developer</span> I'm good at using:
+          Là một <span className="highlight">Front End Developer</span> tôi giỏi sử dụng:
         </h2>
 
         <div className="skills-wrapper">
           <div className="skills-icons">
             {skillIcons.map((Icon, idx) => (
               <div key={idx} className="skill-icon">
-                {Icon ? <Icon /> : ['JS', 'B', 'W'][idx] || ''}
+                {typeof Icon === 'string' || (Icon && Icon.src) ? (
+                  <img src={Icon} alt="skill-icon" className="skill-image" />
+                ) : Icon ? (
+                  <Icon />
+                ) : (
+                  ''
+                )}
               </div>
             ))}
           </div>
