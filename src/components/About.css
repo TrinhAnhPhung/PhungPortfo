@@ -1,0 +1,11 @@
+.about {
+  padding: 5rem 0;
+  background: var(--bg);
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .about {
+    padding: 3rem 0;
+  }
+}

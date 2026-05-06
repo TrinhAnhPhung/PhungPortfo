@@ -1,0 +1,68 @@
+.services {
+  padding: 5rem 0;
+  background: var(--bg);
+  text-align: center;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.service-card {
+  background: var(--bg-light);
+  padding: 2.5rem;
+  border-radius: 20px;
+  transition: all 0.3s;
+  border: 1px solid rgba(74, 95, 212, 0.2);
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  border-color: var(--primary);
+  box-shadow: 0 20px 40px rgba(74, 95, 212, 0.2);
+}
+
+.service-icon {
+  font-size: 3rem;
+  color: var(--primary);
+  margin-bottom: 1rem;
+}
+
+.service-icon svg {
+  font-size: 3rem;
+}
+
+.service-card h4 {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+.price {
+  color: var(--text-light);
+  margin-bottom: 1rem;
+}
+
+.price span {
+  color: var(--primary);
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.service-desc {
+  color: var(--text-light);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .services {
+    padding: 3rem 0;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+}

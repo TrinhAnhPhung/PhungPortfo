@@ -1,0 +1,131 @@
+.reviews {
+  padding: 5rem 0;
+  background: linear-gradient(135deg, var(--bg) 0%, var(--bg-light) 100%);
+  text-align: center;
+}
+
+.reviews-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 2rem;
+  margin-top: 3rem;
+  align-items: center;
+}
+
+.google-review {
+  background: var(--bg);
+  padding: 2rem;
+  border-radius: 20px;
+  border: 1px solid rgba(74, 95, 212, 0.2);
+}
+
+.google-logo {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: #4285f4;
+}
+
+.google-logo svg {
+  font-size: 3rem;
+}
+
+.stars {
+  color: #ffc107;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 0.3rem;
+}
+
+.google-review h4 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.google-review p {
+  color: var(--text-light);
+}
+
+.review-card {
+  background: var(--text);
+  color: #000;
+  padding: 1.5rem;
+  border-radius: 20px;
+  text-align: left;
+}
+
+.reviewer-info {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.reviewer-info img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.reviewer-info h5 {
+  margin-bottom: 0.3rem;
+  color: #000;
+}
+
+.review-meta {
+  font-size: 0.85rem;
+  color: #999;
+}
+
+.menu-dots {
+  cursor: pointer;
+  color: #999;
+}
+
+.review-time {
+  font-size: 0.9rem;
+  color: #999;
+  margin: 0.5rem 0;
+}
+
+.review-text {
+  color: #000;
+  margin-bottom: 1rem;
+}
+
+.review-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.review-actions button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #999;
+  font-size: 1rem;
+  transition: color 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.review-actions button:hover {
+  color: #000;
+}
+
+.view-all-btn {
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 768px) {
+  .reviews {
+    padding: 3rem 0;
+  }
+
+  .reviews-wrapper {
+    grid-template-columns: 1fr;
+  }
+}
